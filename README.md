@@ -1,5 +1,5 @@
 
-![header](https://capsule-render.vercel.app/api?type=waving&fontColor=f7f5f5&height=200&text=SKYRELIC&fontAlign=80&fontAlignY=40&color=780206&descSize=15&desc=powered%20by%20Oshan%20adithya&descAlign=87)
+![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=780206&section=header&reversal=true&text=ONEFOLD&textBg=false&fontColor=f7f5f5&fontSize=70&fontAlign=78&fontAlignY=50&rotate=0&stroke=f7f5f5&strokeWidth=0&desc=A+SOLO+GAME+DEVELOPER&descSize=20&descAlign=82&descAlignY=64)
 # Hi, I'm Oshan
 I'm a Software Engineering undergraduate in my final year at Birmingham City University, based in Sri Lanka. My main focus is Game Development, where I bring imaginative worlds to life through code, alongside building modern full-stack applications, websites and creative digital experiences.<br><br> • Interested in:<br>🎮 Game Development<br>🌐 Full-Stack Web Development<br>🎨 UI/UX & Frontend Design<br>🤖 AI Content Creation<br>🚀 Creative Tech Projects
 
