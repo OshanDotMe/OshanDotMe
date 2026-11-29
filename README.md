@@ -1,5 +1,5 @@
 
-![header](https://capsule-render.vercel.app/api?type=waving&height=250&color=780206&section=header&reversal=true&text=ONEFOLD&textBg=false&fontColor=f7f5f5&fontSize=70&fontAlign=78&fontAlignY=50&rotate=0&stroke=f7f5f5&strokeWidth=0&desc=A+SOLO+GAME+DEVELOPER&descSize=20&descAlign=82&descAlignY=64)
+![header](https://capsule-render.vercel.app/api?type=waving&height=250&color=780206&reversal=false&text=OSGA&textBg=false&fontColor=f7f5f5&fontSize=70&fontAlign=83&fontAlignY=39&rotate=0&strokeWidth=0&desc=OShan+GAmes&descSize=20&descAlign=84&descAlignY=56)
 # Hi, I'm Oshan
 I'm a Software Engineering undergraduate in my final year at Birmingham City University, based in Sri Lanka. My main focus is Game Development, where I bring imaginative worlds to life through code, alongside building modern full-stack applications, websites and creative digital experiences.<br><br> • Interested in:<br>🎮 Game Development<br>🌐 Full-Stack Web Development<br>🎨 UI/UX & Frontend Design<br>🤖 AI Content Creation<br>🚀 Creative Tech Projects
 
